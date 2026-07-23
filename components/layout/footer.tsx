@@ -55,7 +55,7 @@ export function Footer() {
               <h4 className="text-xs font-semibold tracking-[0.12em] text-white/80 uppercase mb-5">Contato</h4>
               <ul className="space-y-4">
                 <li><a href={"tel:" + company.phone} className="group inline-flex items-center gap-2 text-sm text-white/60 hover:text-white transition-colors duration-200"><Phone size={14} className="shrink-0 text-white/40" />{company.phone}</a></li>
-                <li><a href="https://wa.me/5587981370020?text=Fale%20conosco!" target="_blank" rel="noopener noreferrer" className="group inline-flex items-center gap-2 text-sm text-white/60 hover:text-white transition-colors duration-200"><MessageCircle size={14} className="shrink-0 text-white/40" />WhatsApp</a></li>
+                <li><a href="https://wa.me/5587981370020?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20falar%20com%20o%20escrit%C3%B3rio%20Marks%20Cruz%20Advocacia" target="_blank" rel="noopener noreferrer" className="group inline-flex items-center gap-2 text-sm text-white/60 hover:text-white transition-colors duration-200"><MessageCircle size={14} className="shrink-0 text-white/40" />WhatsApp</a></li>
                 <li><a href={company.social.instagram} target="_blank" rel="noopener noreferrer" className="group inline-flex items-center gap-2 text-sm text-white/60 hover:text-white transition-colors duration-200"><Camera size={14} className="shrink-0 text-white/40" />Instagram</a></li>
                 <li className="flex items-start gap-2 text-sm text-white/60"><MapPin size={14} className="shrink-0 text-white/40 mt-0.5" /><span>{company.address}<br />{company.city}</span></li>
               </ul>

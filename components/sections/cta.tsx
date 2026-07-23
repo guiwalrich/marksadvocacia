@@ -77,12 +77,12 @@ export function Cta() {
                 asChild
               >
                 <a
-                  href="https://wa.me/5587981370020"
+                  href="https://wa.me/5587981370020?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20falar%20com%20o%20escrit%C3%B3rio%20Marks%20Cruz%20Advocacia"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
                   <MessageCircle size={16} />
-                  Agendar Consulta
+                  Fale Conosco
                 </a>
               </Button>
 
