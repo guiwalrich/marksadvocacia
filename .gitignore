@@ -39,3 +39,16 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# arquivos locais e auxiliares
+.vscode/
+AGENTS.md
+CLAUDE.md
+TODO.md
+fix-hero.js
+fix.js
+public/file.svg
+public/globe.svg
+public/next.svg
+public/vercel.svg
+public/window.svg

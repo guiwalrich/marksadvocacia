@@ -12,7 +12,6 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
-    // Auxiliary scripts that use CommonJS (require)
     "fix-hero.js",
     "fix.js",
   ]),

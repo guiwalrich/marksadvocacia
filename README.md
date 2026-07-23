@@ -1,36 +1,59 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Marks Cruz Advocacia
 
-## Getting Started
+Site institucional da **Marks Cruz Advocacia**, desenvolvido para apresentar o escritório, suas áreas de atuação e canais de atendimento.
 
-First, run the development server:
+## Destaques
+
+- Apresentação institucional e áreas de atuação jurídica
+- Seções de processo, diferenciais, depoimentos e perguntas frequentes
+- Atendimento direto por WhatsApp
+- Design responsivo para dispositivos móveis e desktop
+- Deploy contínuo pela Vercel a cada atualização na branch `master`
+
+## Tecnologias
+
+- [Next.js](https://nextjs.org/)
+- [React](https://react.dev/)
+- [TypeScript](https://www.typescriptlang.org/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [Framer Motion](https://www.framer.com/motion/)
+
+## Executar localmente
+
+Pré-requisito: Node.js 20 ou superior.
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abra [http://localhost:3000](http://localhost:3000) no navegador.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Comando | Descrição |
+| --- | --- |
+| `npm run dev` | Inicia o ambiente de desenvolvimento. |
+| `npm run lint` | Verifica a qualidade do código. |
+| `npm run build` | Gera a versão otimizada para produção. |
+| `npm run start` | Inicia localmente a versão de produção. |
 
-## Learn More
+## Estrutura do projeto
 
-To learn more about Next.js, take a look at the following resources:
+```text
+app/          Rotas, layout global e estilos
+components/   Componentes de interface e seções da página
+data/         Conteúdos estruturados do site
+lib/          Utilitários compartilhados
+public/       Imagens e demais arquivos estáticos
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Publicação
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+O projeto é publicado pela Vercel e integrado a este repositório. Cada `git push` para a branch `master` inicia automaticamente uma nova publicação.
 
-## Deploy on Vercel
+## Contato
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Telefone e WhatsApp: (87) 98137-0020
+- E-mail: contato@markscruz.adv.br
+- Instagram: [@markscruzadvocacia](https://www.instagram.com/markscruzadvocacia/)
